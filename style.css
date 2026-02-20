@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #1c1c1c, #2b2b2b);
+    font-family: 'Playfair Display', serif;
+    color: #f5f5f5;
+}
+
+header {
+    text-align: center;
+    padding: 90px 0 60px 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+}
+
+header h1 {
+    font-size: 80px;
+    letter-spacing: 18px;
+    margin: 0;
+    background: linear-gradient(90deg, #ffffff, #c9b37e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header h1::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #c9b37e, transparent);
+    margin: 25px auto 0 auto;
+}
+
+.tagg {
+    font-size: 16px;
+    margin-top: 20px;
+    color: #aaa;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.maine {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.lol {
+    text-align: center;
+    width: 100%;
+    font-size: 30px;
+    margin: 100px 0 60px 0;
+    letter-spacing: 5px;
+    color: #c9b37e;
+}
+
+/* ===== MOVIES TABLE ===== */
+.lolxd {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 120px auto;
+    text-align: center;
+}
+
+
+.lolxd td {
+    padding: 70px 60px;
+    vertical-align: top;
+    transition: transform 0.4s ease;
+    border-spacing: 60px 40px;
+}
+
+.lolxd img {
+    width: 240px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: all 0.5s ease;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+    filter: brightness(0.85);
+}
+
+.lolxd td:hover img {
+    transform: scale(1.08) translateY(-15px);
+    box-shadow: 0 40px 90px rgba(0,0,0,0.9);
+    filter: brightness(1);
+}
+
+.lolxd h3 {
+    margin-top: 25px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.lolxd p {
+    font-size: 14px;
+    color: #bbbbbb;
+    max-width: 260px;
+    margin: 15px auto 0 auto;
+    line-height: 1.6;
+}
+
+.xddd {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto 140px auto;
+    border-collapse: collapse;
+    font-size: 16px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.xddd th {
+    text-align: left;
+    padding: 20px;
+    border-bottom: 2px solid #c9b37e;
+    letter-spacing: 3px;
+    color: #c9b37e;
+}
+
+.xddd td {
+    padding: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    transition: background 0.3s ease;
+}
+
+.xddd tr:hover td {
+    background: rgba(201,179,126,0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 60px;
+    font-size: 14px;
+    color: #999;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
